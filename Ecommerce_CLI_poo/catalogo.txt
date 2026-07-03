@@ -1,0 +1,2 @@
+102,Zapatillas puma,calzado,40000.0
+103,Gorro zonic puma,accesorios ,9990.0
